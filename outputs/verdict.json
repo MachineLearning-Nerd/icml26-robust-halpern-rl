@@ -1,0 +1,47 @@
+{
+  "c1_sample_complexity": {
+    "passed": true,
+    "slope": -0.44510411010509604,
+    "nsamples": [
+      10,
+      50,
+      100,
+      500,
+      2000
+    ],
+    "errors": [
+      0.13286742853205802,
+      0.03803605840313029,
+      0.03927806471426176,
+      0.019720830776642995,
+      0.010858735851847268
+    ]
+  },
+  "c2_discounted_worse": {
+    "passed": true,
+    "ratio": 2500.0
+  },
+  "c3_span_bound": {
+    "passed": true,
+    "g_star": 0.7963183180658738,
+    "g_sub": 0.5421649708402241,
+    "gain_gap": 0.25415334722564975,
+    "residual_span": 1.1483385193090658
+  },
+  "c4_halpern_convergence": {
+    "passed": true,
+    "span_k0": 1.4179133783848437,
+    "span_k2000": 0.0006791618524246701
+  },
+  "c5_recursive_bounded": {
+    "passed": true,
+    "var_median": 0.07578892124454106,
+    "var_max": 0.08402541201108203
+  },
+  "c6_finite_sample": {
+    "passed": true,
+    "g_final": 0.7963183180658738,
+    "g_opt": 0.7963183180658738,
+    "gap": 0.0
+  }
+}
