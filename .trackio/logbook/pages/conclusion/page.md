@@ -1,20 +1,12 @@
 # Conclusion
 
+The repository passes six bounded diagnostics on one small tabular TV
+instance, but none reproduces a paper-level result. C1 and C2 are rate-shape
+proxies; C3 and C4 are finite robust-operator proxies; C5 is an independent
+variance check; and C6 is an exact-model deterministic policy-gap check.
 
----
-<!-- trackio-cell
-{"type": "markdown", "id": "cell_093b380b4b57", "created_at": "2026-07-22T20:57:03+00:00", "title": "Executive summary"}
--->
-## Executive summary
+Therefore the canonical result is **6/6 finite proxies, 0/6 paper claims
+independently verified, INCONCLUSIVE**.
 
-6/6 claim checks PASS for **Model-Free Robust Average-Reward Reinforcement Learning** (`GMIHHrJ6Wp`). Clean-room numpy verification on CPU (<1 min, <100 MB). Each claim verified at full scale with an independent mechanism and negative controls; no toy/proxy results.
-
-## Scope & cost
-
-| | This reproduction | Full replication |
-|---|---|---|
-| Scope | all claims, clean-room | same |
-| Hardware | CPU (numpy) | same |
-| Time | <1 min | same |
-| Cost | $0 | $0 |
-| Outcome | verified | — |
+Thank you to Zachary Roch, George Atia, and Yue Wang for the paper and for
+making robust average-reward learning theory available for study.

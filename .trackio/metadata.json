@@ -1,9 +1,17 @@
 {
   "paper_arxiv": "2505.12462",
   "paper_orid": "GMIHHrJ6Wp",
+  "paper_title": "Model-Free Robust Average-Reward Reinforcement Learning with Sample Complexity Analysis",
+  "authors": [
+    "Zachary Roch",
+    "George Atia",
+    "Yue Wang"
+  ],
   "tags": [
     "icml2026-repro",
-    "paper-GMIHHrJ6Wp"
+    "robust-halpern",
+    "evidence-audit"
   ],
-  "last_page": "conclusion"
+  "status": "INCONCLUSIVE: 6/6 finite proxies pass; 0/6 paper claims verified",
+  "last_page": "overview"
 }

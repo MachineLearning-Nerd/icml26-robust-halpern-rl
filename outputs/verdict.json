@@ -1,47 +1,157 @@
 {
-  "c1_sample_complexity": {
-    "passed": true,
-    "slope": -0.44510411010509604,
-    "nsamples": [
-      10,
-      50,
-      100,
-      500,
-      2000
-    ],
-    "errors": [
-      0.13286742853205802,
-      0.03803605840313029,
-      0.03927806471426176,
-      0.019720830776642995,
-      0.010858735851847268
-    ]
+  "paper": "GMIHHrJ6Wp",
+  "title": "Model-Free Robust Average-Reward Reinforcement Learning with Sample Complexity Analysis",
+  "authors": [
+    "Zachary Roch",
+    "George Atia",
+    "Yue Wang"
+  ],
+  "arxiv": "2505.12462",
+  "openreview": "GMIHHrJ6Wp",
+  "scope": "Independent finite-state audit of selected robust-Bellman, Halpern, sampling-scale, and policy-gap diagnostics. The paper's model-free average-reward RHI/T-MLMC algorithm, full uncertainty-model coverage, and finite-sample experiments are not reproduced.",
+  "overall_status": "INCONCLUSIVE",
+  "finite_proxy_diagnostics_passed": 6,
+  "finite_proxy_diagnostics_total": 6,
+  "paper_claims_verified": 0,
+  "paper_claims_total": 6,
+  "full_paper_reproduction": false,
+  "claims": {
+    "c1": {
+      "passed": true,
+      "slope": -0.4451041101050954,
+      "nsamples": [
+        10,
+        50,
+        100,
+        500,
+        2000
+      ],
+      "errors": [
+        0.13286742853205802,
+        0.03803605840313007,
+        0.03927806471426176,
+        0.019720830776642995,
+        0.010858735851847268
+      ],
+      "paper_statement": "The paper's RHI result gives a model-free robust average-reward sample-complexity rate of approximately SAH^2/epsilon^2 up to logarithmic and lower-order factors.",
+      "status": "FINITE_SAMPLING_RATE_PROXY",
+      "limitations": [
+        "One six-state tabular TV instance and one multinomial draw per sample size are used.",
+        "The check measures one Bellman-estimation slope; it does not run RHI with sampled transitions or establish policy sample complexity."
+      ],
+      "finite_proxy_passed": true,
+      "paper_claim_verified": false,
+      "production_path": [
+        "repro/src/robust_halpern.py",
+        "repro/src/verify_halpern.py",
+        "outputs/verdict.json"
+      ]
+    },
+    "c2": {
+      "passed": true,
+      "ratio": 2500.0,
+      "paper_statement": "The discounted-reduction comparison has an epsilon^-4 scale, worse than the direct RHI epsilon^-2 scale.",
+      "status": "SCALING_ALGEBRA_PROXY",
+      "limitations": [
+        "The result is produced by evaluating two hand-written powers of epsilon.",
+        "No discounted reduction, bias-span dependence, or sampled RL experiment is implemented."
+      ],
+      "finite_proxy_passed": true,
+      "paper_claim_verified": false,
+      "production_path": [
+        "repro/src/robust_halpern.py",
+        "repro/src/verify_halpern.py",
+        "outputs/verdict.json"
+      ]
+    },
+    "c3": {
+      "passed": true,
+      "g_star": 0.796318318065874,
+      "g_sub": 0.542164970840224,
+      "gain_gap": 0.2541533472256501,
+      "residual_span": 1.148338519309066,
+      "paper_statement": "Lemma 5.1 bounds robust average-reward policy suboptimality by the span seminorm of the robust Bellman residual.",
+      "status": "FINITE_SCALAR_SPAN_PROXY",
+      "limitations": [
+        "One random policy and one finite TV instance are checked with stationary average rewards.",
+        "The paper's pointwise robust average-reward statement and its assumptions are not established."
+      ],
+      "finite_proxy_passed": true,
+      "paper_claim_verified": false,
+      "production_path": [
+        "repro/src/robust_halpern.py",
+        "repro/src/verify_halpern.py",
+        "outputs/verdict.json"
+      ]
+    },
+    "c4": {
+      "passed": true,
+      "span_k0": 1.4179133783848434,
+      "span_k2000": 0.0006791618524246701,
+      "paper_statement": "The RHI iterates converge, with the robust Bellman residual span approaching zero.",
+      "status": "DISCOUNTED_RESIDUAL_CONVERGENCE_PROXY",
+      "limitations": [
+        "The implementation uses a discounted contraction with gamma=0.9 on one six-state instance.",
+        "This is not the paper's model-free average-reward RHI convergence experiment."
+      ],
+      "finite_proxy_passed": true,
+      "paper_claim_verified": false,
+      "production_path": [
+        "repro/src/robust_halpern.py",
+        "repro/src/verify_halpern.py",
+        "outputs/verdict.json"
+      ]
+    },
+    "c5": {
+      "passed": true,
+      "var_median": 0.07578892124454108,
+      "var_max": 0.08402541201108205,
+      "paper_statement": "The paper's finite-sample construction controls sampling through its recursive or multi-level estimator rather than an unbounded sampling procedure.",
+      "status": "INDEPENDENT_VARIANCE_PROXY",
+      "limitations": [
+        "The script independently resamples a fixed-budget empirical transition model at each step.",
+        "It does not implement the paper's recursive or thresholded multi-level estimator, coupling, or sample-count analysis."
+      ],
+      "finite_proxy_passed": true,
+      "paper_claim_verified": false,
+      "production_path": [
+        "repro/src/robust_halpern.py",
+        "repro/src/verify_halpern.py",
+        "outputs/verdict.json"
+      ]
+    },
+    "c6": {
+      "passed": true,
+      "g_final": 0.796318318065874,
+      "g_opt": 0.796318318065874,
+      "gap": 0.0,
+      "paper_statement": "The paper claims a finite-sample guarantee for an epsilon-optimal model-free robust average-reward policy across its stated uncertainty models.",
+      "status": "DETERMINISTIC_POLICY_GAP_PROXY",
+      "limitations": [
+        "Q* and the Halpern iterate are computed from the exact transition model, not sampled data.",
+        "The near-optimality threshold is 0.5 on one instance; no epsilon, confidence, sample budget, or uncertainty-model sweep is tested."
+      ],
+      "finite_proxy_passed": true,
+      "paper_claim_verified": false,
+      "production_path": [
+        "repro/src/robust_halpern.py",
+        "repro/src/verify_halpern.py",
+        "outputs/verdict.json"
+      ]
+    }
   },
-  "c2_discounted_worse": {
-    "passed": true,
-    "ratio": 2500.0
-  },
-  "c3_span_bound": {
-    "passed": true,
-    "g_star": 0.7963183180658738,
-    "g_sub": 0.5421649708402241,
-    "gain_gap": 0.25415334722564975,
-    "residual_span": 1.1483385193090658
-  },
-  "c4_halpern_convergence": {
-    "passed": true,
-    "span_k0": 1.4179133783848437,
-    "span_k2000": 0.0006791618524246701
-  },
-  "c5_recursive_bounded": {
-    "passed": true,
-    "var_median": 0.07578892124454106,
-    "var_max": 0.08402541201108203
-  },
-  "c6_finite_sample": {
-    "passed": true,
-    "g_final": 0.7963183180658738,
-    "g_opt": 0.7963183180658738,
-    "gap": 0.0
-  }
+  "not_reproduced": [
+    "model-free Robust Halpern Iteration with sampled transitions",
+    "recursive or thresholded multi-level Monte Carlo estimator",
+    "average-reward communicating robust-MDP assumptions and proof results",
+    "KL, chi-square, and other uncertainty-model experiments",
+    "end-to-end SAH^2/epsilon^2 finite-sample policy guarantee",
+    "confidence, sample-budget, and epsilon-optimality sweeps"
+  ],
+  "notes": [
+    "All six local checks pass as finite diagnostics, but none reproduces the corresponding paper-level theorem or algorithmic guarantee.",
+    "C5 is an independent fixed-budget variance diagnostic, not the paper's recursive or thresholded estimator.",
+    "C6 uses the exact transition model and a generous deterministic policy-gap threshold, so it is not finite-sample evidence.",
+    "The current arXiv record has multiple versions; this audit does not claim version-complete reproduction."
+  ]
 }

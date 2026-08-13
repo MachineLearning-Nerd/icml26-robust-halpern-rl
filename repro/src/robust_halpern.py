@@ -1,5 +1,7 @@
-"""Clean-room Robust Halpern Iteration (RHI) for robust average-reward RL
-(arXiv 2505.12462). numpy, CPU. Tabular (s,a)-rectangular TV-contamination model.
+"""Finite robust-Bellman diagnostics related to arXiv 2505.12462.
+
+numpy, CPU. Tabular (s,a)-rectangular TV-contamination model. This module is
+not the paper's complete model-free average-reward RHI/T-MLMC implementation.
 
 Robust Bellman optimality operator (discounted reduction, Assumption 2.6 full row rank):
   T_P(Q)(s,a) = r(s,a) + gamma * min_{P~ in U} sum_s' P~(s'|s,a) * max_a' Q(s',a')
@@ -12,9 +14,9 @@ Converges to fixed point; span residual Sp(T_P(Q_k) - Q_k) -> 0 (Thm 5.2).
 Span seminorm: Sp(v) = max(v) - min(v).
 Lemma 5.1: 0 <= g*_P - g^pi_P(s) <= Sp(T_P(Q) - Q)  (gain suboptimality <= residual span).
 
-Sample complexity (Thm): model-free estimate of T_P(Q) from n transition samples;
-estimation error O(1/sqrt(n)) -> need n ~ eps^-2 samples for eps error (RHI, Thm 5.x).
-Reduction-to-discounted needs bias-span H knowledge -> worse O(eps^-4) (Thm 4.2).
+The verifier includes a finite sampling-rate diagnostic and an algebraic
+comparison of epsilon powers, but those checks do not establish the paper's
+sample-complexity theorems.
 """
 from __future__ import annotations
 import numpy as np

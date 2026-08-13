@@ -1,0 +1,20 @@
+{
+  "paper": "GMIHHrJ6Wp",
+  "arxiv": "2505.12462",
+  "overall_status": "INCONCLUSIVE",
+  "finite_proxy_diagnostics_passed": 6,
+  "finite_proxy_diagnostics_total": 6,
+  "paper_claims_verified": 0,
+  "paper_claims_total": 6,
+  "full_paper_reproduction": false,
+  "publication_gate_passed": true,
+  "meaning": "The scoped finite-proxy evidence is internally consistent; paper-level claims remain unverified.",
+  "claim_statuses": {
+    "c1": "FINITE_SAMPLING_RATE_PROXY",
+    "c2": "SCALING_ALGEBRA_PROXY",
+    "c3": "FINITE_SCALAR_SPAN_PROXY",
+    "c4": "DISCOUNTED_RESIDUAL_CONVERGENCE_PROXY",
+    "c5": "INDEPENDENT_VARIANCE_PROXY",
+    "c6": "DETERMINISTIC_POLICY_GAP_PROXY"
+  }
+}

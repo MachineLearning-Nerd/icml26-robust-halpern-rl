@@ -1,8 +1,12 @@
 {
   "paper": "GMIHHrJ6Wp",
+  "arxiv": "2505.12462",
   "tests_passed": true,
   "publication_gate_passed": true,
-  "claims_verified": 6,
+  "overall_status": "INCONCLUSIVE",
+  "finite_proxy_diagnostics_passed": 6,
+  "finite_proxy_diagnostics_total": 6,
+  "claims_verified": 0,
   "claims_total": 6,
-  "arxiv": "2505.12462"
+  "full_paper_reproduction": false
 }
