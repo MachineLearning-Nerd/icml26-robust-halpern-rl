@@ -42,3 +42,7 @@ The final publication check must confirm:
 4. Paginated commit attribution reports MachineLearning-Nerd for every
    reachable commit.
 5. No reachable commit contains the old Claude co-author trailer.
+
+## Live verification
+
+The final remote audit confirmed repository name `icml26-robust-halpern-rl`, default branch `main`, sole remote branch `main`, canonical paper homepage, README and gate publication, and MachineLearning-Nerd as both author and committer on all reachable commits.

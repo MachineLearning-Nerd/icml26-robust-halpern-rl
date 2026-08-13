@@ -25,8 +25,7 @@ robust transition uncertainty, a sampling oracle/multi-level estimator, and
 sample-complexity guarantees for epsilon-optimal policies.
 
 - Authors: Zachary Roch, George Atia, and Yue Wang
-- arXiv: https://arxiv.org/abs/2505.12462
-- Version cited for this audit: https://arxiv.org/abs/2505.12462v3
+- Audit source: [arXiv:2505.12462v3](https://arxiv.org/abs/2505.12462v3), revised 2026-06-21
 - OpenReview: https://openreview.net/forum?id=GMIHHrJ6Wp
 
 The arXiv record identifies the work as accepted by ICML 2026 and describes

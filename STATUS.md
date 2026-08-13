@@ -1,5 +1,6 @@
 # Status
 
+- Audit source: [arXiv 2505.12462v3](https://arxiv.org/abs/2505.12462v3), revised 2026-06-21
 - Overall: `INCONCLUSIVE`
 - Finite or algebraic diagnostics: 6/6 pass
 - Paper claims independently verified: 0/6
