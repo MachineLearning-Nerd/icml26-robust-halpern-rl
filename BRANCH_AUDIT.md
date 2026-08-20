@@ -1,48 +1,35 @@
 # Branch and attribution audit
 
-## Historical state
+## Repository transition
 
-Before normalization, the repository was:
+- Legacy repository: icml26-repro-GMIHHrJ6Wp-robust-halpern-rl
+- Canonical repository: icml26-robust-halpern-rl
+- Source tip before this documentation pass:
+  80ebcbdf08e62886eef8bb349b5b1cb0629d14e2
+- Historical legacy tip:
+  5b7c4aa6b60f838fc8b2425c705bd1c243082736
+- Pre-edit recovery bundle:
+  /tmp/icml26-robust-halpern-before-history.jcRTxr/icml26-robust-halpern-before-history.bundle
+- Recovery bundle SHA-256:
+  85b4586e2573dcc95e4f88d750133f2a2491d6739c5b416c9819b0449e67e17a
 
-- Name: `icml26-repro-GMIHHrJ6Wp-robust-halpern-rl`
-- Remote: `MachineLearning-Nerd/icml26-repro-GMIHHrJ6Wp-robust-halpern-rl`
-- Default branch: `master`
-- Historical tip: `5b7c4aa6b60f838fc8b2425c705bd1c243082736`
-- Branches observed: `master` only
-
-The historical commit used `DineshAI / dinesh.ai.bot@gmail.com` and included
-a Claude co-author trailer. Its `6/6 PASS` message described paper claims
-without recording the finite-proxy limitations; the normalized history
-replaces that overclaiming message.
+The old repository used master as its default branch. The canonical
+repository uses main, and the old branch is not published.
 
 ## Canonical state
 
-- Proposed repository: `MachineLearning-Nerd/icml26-robust-halpern-rl`
-- Canonical branch: `main`
-- Legacy `master` branch: removed after publication
-- Expected branch count: one
-
-All reachable published commits must use:
+- Canonical branch: main
+- Published branch count: one
+- Expected reachable identity:
 
 ~~~text
-MachineLearning-Nerd
-37579156+MachineLearning-Nerd@users.noreply.github.com
+MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>
 ~~~
 
-No Claude co-author trailer is permitted in the canonical history.
+The former DineshAI and numeric noreply attribution is not permitted in the
+canonical reachable history. No Claude co-author trailer is permitted.
 
-## Verification checklist
+## Verification contract
 
-The final publication check must confirm:
-
-1. GitHub metadata uses the canonical repository name and `main` as default.
-2. The only remote branch is `main`.
-3. `main` contains `README.md`, `STATUS.md`, `GATE_READY.md`, this file, the
-   canonical verdict, and the publication gate.
-4. Paginated commit attribution reports MachineLearning-Nerd for every
-   reachable commit.
-5. No reachable commit contains the old Claude co-author trailer.
-
-## Live verification
-
-The final remote audit confirmed repository name `icml26-robust-halpern-rl`, default branch `main`, sole remote branch `main`, canonical paper homepage, README and gate publication, and MachineLearning-Nerd as both author and committer on all reachable commits.
+The final verifier checks the exact documentation files, six-claim status
+map, one-branch state, canonical identities, and publication_allowed=false.

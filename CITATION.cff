@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite the paper and this repository."
+title: "Model-Free Robust Average-Reward Reinforcement Learning with Sample Complexity Analysis"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Roch
+    given-names: Zachary
+  - family-names: Atia
+    given-names: George
+  - family-names: Wang
+    given-names: Yue
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-robust-halpern-rl"
+url: "https://arxiv.org/abs/2505.12462"
+abstract: "An independent, bounded evidence audit of robust Halpern and finite tabular proxies."
+keywords:
+  - robust reinforcement learning
+  - average reward
+  - Halpern iteration
+  - reproducibility
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2505.12462"
+    description: "Paper DOI"
+preferred-citation:
+  type: article
+  title: "Model-Free Robust Average-Reward Reinforcement Learning with Sample Complexity Analysis"
+  authors:
+    - family-names: Roch
+      given-names: Zachary
+    - family-names: Atia
+      given-names: George
+    - family-names: Wang
+      given-names: Yue
+  year: 2025
+  journal: "arXiv preprint arXiv:2505.12462"

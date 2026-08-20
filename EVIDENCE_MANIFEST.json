@@ -1,0 +1,79 @@
+{
+  "scope": "bounded_robust_bellman_and_halpern_proxy_audit",
+  "evidence_points_supported": 10,
+  "evidence_points_total": 12,
+  "points": [
+    {
+      "id": "E1",
+      "status": "SUPPORTED",
+      "description": "Paper title, authors, arXiv, OpenReview, and collection anchor are pinned.",
+      "source": "outputs/verdict.json"
+    },
+    {
+      "id": "E2",
+      "status": "SUPPORTED",
+      "description": "The paper version boundary and independent audit scope are documented.",
+      "source": "README.md and SOURCE_AUDIT.md"
+    },
+    {
+      "id": "E3",
+      "status": "SUPPORTED",
+      "description": "The finite tabular source and exact-model boundary are recorded.",
+      "source": "README.md and SOURCE_AUDIT.md"
+    },
+    {
+      "id": "E4",
+      "status": "SUPPORTED",
+      "description": "The C1 finite sampling-rate proxy is recorded with its producer and limitation.",
+      "source": "outputs/verdict.json:claims.c1"
+    },
+    {
+      "id": "E5",
+      "status": "SUPPORTED",
+      "description": "The C2 scaling-algebra proxy is recorded with its producer and limitation.",
+      "source": "outputs/verdict.json:claims.c2"
+    },
+    {
+      "id": "E6",
+      "status": "SUPPORTED",
+      "description": "The C3 scalar-span proxy is recorded with its producer and limitation.",
+      "source": "outputs/verdict.json:claims.c3"
+    },
+    {
+      "id": "E7",
+      "status": "SUPPORTED",
+      "description": "The C4 discounted residual-convergence proxy is recorded with its limitation.",
+      "source": "outputs/verdict.json:claims.c4"
+    },
+    {
+      "id": "E8",
+      "status": "SUPPORTED",
+      "description": "The C5 independent variance proxy is recorded with its estimator boundary.",
+      "source": "outputs/verdict.json:claims.c5"
+    },
+    {
+      "id": "E9",
+      "status": "SUPPORTED",
+      "description": "The C6 exact-model policy-gap proxy is recorded with its limitation.",
+      "source": "outputs/verdict.json:claims.c6"
+    },
+    {
+      "id": "E10",
+      "status": "SUPPORTED",
+      "description": "The historical run log, six-claim verdict, and structural gate agree.",
+      "source": "outputs/verify_run.log, outputs/gate.json, and publication_gate.json"
+    },
+    {
+      "id": "E11",
+      "status": "NOT_AVAILABLE",
+      "description": "Model-free sampled RHI, recursive or thresholded MLMC, and average-reward theorem evidence is not available.",
+      "source": "SOURCE_AUDIT.md and outputs/verdict.json"
+    },
+    {
+      "id": "E12",
+      "status": "NOT_AVAILABLE",
+      "description": "Uncertainty-model coverage, confidence sweeps, and end-to-end finite-sample experiments are not available.",
+      "source": "SOURCE_AUDIT.md and outputs/verdict.json"
+    }
+  ]
+}

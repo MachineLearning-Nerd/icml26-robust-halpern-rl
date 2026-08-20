@@ -1,0 +1,70 @@
+{
+  "paper": {
+    "title": "Model-Free Robust Average-Reward Reinforcement Learning with Sample Complexity Analysis",
+    "authors": [
+      "Zachary Roch",
+      "George Atia",
+      "Yue Wang"
+    ],
+    "arxiv": "2505.12462",
+    "openreview": "GMIHHrJ6Wp",
+    "collection_anchor": "GMIHHrJ6Wp"
+  },
+  "complete_paper_reproduction": false,
+  "claims": [
+    {
+      "id": "C1",
+      "source_key": "c1",
+      "paper_claim": "RHI has an approximately SAH^2/epsilon^2 model-free sample-complexity rate.",
+      "status": "FINITE_SAMPLING_RATE_PROXY",
+      "paper_claim_verified": false,
+      "producer": "repro/src/robust_halpern.py; repro/src/verify_halpern.py",
+      "evidence": "outputs/verdict.json:claims.c1"
+    },
+    {
+      "id": "C2",
+      "source_key": "c2",
+      "paper_claim": "Discounted reduction has epsilon^-4 scale versus RHI epsilon^-2 scale.",
+      "status": "SCALING_ALGEBRA_PROXY",
+      "paper_claim_verified": false,
+      "producer": "repro/src/robust_halpern.py; repro/src/verify_halpern.py",
+      "evidence": "outputs/verdict.json:claims.c2"
+    },
+    {
+      "id": "C3",
+      "source_key": "c3",
+      "paper_claim": "Robust average-reward policy gap is bounded by a Bellman residual span.",
+      "status": "FINITE_SCALAR_SPAN_PROXY",
+      "paper_claim_verified": false,
+      "producer": "repro/src/robust_halpern.py; repro/src/verify_halpern.py",
+      "evidence": "outputs/verdict.json:claims.c3"
+    },
+    {
+      "id": "C4",
+      "source_key": "c4",
+      "paper_claim": "RHI residual spans converge to zero.",
+      "status": "DISCOUNTED_RESIDUAL_CONVERGENCE_PROXY",
+      "paper_claim_verified": false,
+      "producer": "repro/src/robust_halpern.py; repro/src/verify_halpern.py",
+      "evidence": "outputs/verdict.json:claims.c4"
+    },
+    {
+      "id": "C5",
+      "source_key": "c5",
+      "paper_claim": "The recursive or multi-level sampling construction controls finite sampling.",
+      "status": "INDEPENDENT_VARIANCE_PROXY",
+      "paper_claim_verified": false,
+      "producer": "repro/src/robust_halpern.py; repro/src/verify_halpern.py",
+      "evidence": "outputs/verdict.json:claims.c5"
+    },
+    {
+      "id": "C6",
+      "source_key": "c6",
+      "paper_claim": "A model-free finite-sample procedure returns an epsilon-optimal policy.",
+      "status": "DETERMINISTIC_POLICY_GAP_PROXY",
+      "paper_claim_verified": false,
+      "producer": "repro/src/robust_halpern.py; repro/src/verify_halpern.py",
+      "evidence": "outputs/verdict.json:claims.c6"
+    }
+  ]
+}

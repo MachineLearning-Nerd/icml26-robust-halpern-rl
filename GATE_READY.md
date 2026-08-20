@@ -1,31 +1,27 @@
-# Publication gate
+# Documentation gate
 
-This repository is publication-ready as an **honest finite-proxy audit**. It
-is not marked as a full reproduction of the paper.
+This repository is ready to publish as an honest finite-proxy audit. It is
+not a full reproduction of the model-free robust average-reward paper.
 
 ## Gate decision
 
-- Overall status: `INCONCLUSIVE`
-- Finite or algebraic diagnostics passed: 6/6
+- Overall status: INCONCLUSIVE
+- Finite or algebraic diagnostics: 6/6 pass
+- Scoped evidence points: 10/12 supported
 - Paper claims independently verified: 0/6
-- Full paper reproduction: `false`
-- Gate: `PASS` for the stated audit scope
+- Complete paper reproduction: false
+- Current score claim: false
+- publication_allowed: false
+- Gate status: PASS for the stated audit scope
 
 Expected claim statuses:
 
-- C1 `FINITE_SAMPLING_RATE_PROXY`
-- C2 `SCALING_ALGEBRA_PROXY`
-- C3 `FINITE_SCALAR_SPAN_PROXY`
-- C4 `DISCOUNTED_RESIDUAL_CONVERGENCE_PROXY`
-- C5 `INDEPENDENT_VARIANCE_PROXY`
-- C6 `DETERMINISTIC_POLICY_GAP_PROXY`
+- C1 FINITE_SAMPLING_RATE_PROXY
+- C2 SCALING_ALGEBRA_PROXY
+- C3 FINITE_SCALAR_SPAN_PROXY
+- C4 DISCOUNTED_RESIDUAL_CONVERGENCE_PROXY
+- C5 INDEPENDENT_VARIANCE_PROXY
+- C6 DETERMINISTIC_POLICY_GAP_PROXY
 
-Run:
-
-~~~bash
-PYTHONDONTWRITEBYTECODE=1 python3 repro/src/verify_halpern.py
-PYTHONDONTWRITEBYTECODE=1 python3 repro/src/finalize_gate.py
-~~~
-
-The gate validates that the mixed scope is documented consistently. PASS does
-not mean that the paper's algorithm or theorems were proved.
+Run repro/src/finalize_gate.py only when intentionally checking metadata.
+The standardization pass did not run the scientific producer.
